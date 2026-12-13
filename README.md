@@ -2,20 +2,13 @@
 
 Perguntas em linguagem comum sobre vacinação de cães e gatos, respondidas apenas com base nas diretrizes da WSAVA 2024, com a página citada. Se a informação não está nos trechos encontrados, a resposta é "não encontrei".
 
-## Exemplo
+## 💻 Interface
 
-```
-python search.py qual idade para vacinar contra a gripe em cães
-```
+Um chat no navegador, feito com HTML, CSS e JavaScript. O FastAPI recebe a pergunta e chama a mesma função usada no terminal. A tela tem perguntas sugeridas, entende perguntas de continuação e transforma a página citada em um link para o PDF oficial.
 
-> A idade de início para vacinar contra influenza canina, parainfluenza e *Bordetella* em cães é a seguinte:
->
-> - Parainfluenza Canina (CPiV, VVM, parenteral): idade mínima de 6 semanas
-> - Influenza Canina (H3N8, H3N2 ou bivalente): idade mínima de 6 semanas
-> - *Bordetella bronchiseptica* de mucosa (intranasal ou oral): algumas a partir de 3 semanas, outras de 7 ou 8, conforme a bula
-> - *Bordetella bronchiseptica* injetável (parenteral): o guia não informa a idade de início
->
-> (p. 13)
+![Demonstração do chat com três perguntas](static/demo.gif)
+
+*Demonstração montada com respostas reais do sistema; o tempo de espera foi encurtado.*
 
 ## ⚙️ Como funciona
 

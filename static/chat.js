@@ -30,7 +30,8 @@ function addMessage(text, type) {
   // **texto** vira negrito, sem usar innerHTML
   text.split('**').forEach((part, i) => {
     const node = document.createElement(i % 2 ? 'strong' : 'span');
-    addPageLinks(node, part);
+    // tira os asteriscos de *itálico*, como em *Giardia*
+    addPageLinks(node, part.replace(/\*(?=\S)([^*\n]+)\*/g, '$1'));
     message.append(node);
   });
   messages.append(message);
