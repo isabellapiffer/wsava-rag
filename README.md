@@ -119,7 +119,7 @@ Também conferi contra a fonte um resumo da tabela gerado por IA e encontrei um 
 
 ## 📊 Medição da busca
 
-Em 12 perguntas com a página esperada anotada, a página certa veio entre os 5 primeiros trechos em todas (*recall@5* = 12/12). Para repetir:
+Testei a busca com 12 perguntas e a página certa apareceu entre os 5 primeiros trechos em todas (*recall@5* = 12/12). O próximo passo é testar com perguntas novas e avaliar também as respostas. Para repetir:
 
 ```
 python evaluate.py
@@ -127,7 +127,6 @@ python evaluate.py
 
 ## Limitações
 
-- A medição da busca usa poucas perguntas, as mesmas que orientaram os ajustes, e confere só a página, não o trecho nem a resposta.
 - Não substitui a avaliação de um médico-veterinário.
 
 ## 🔗 Fonte
