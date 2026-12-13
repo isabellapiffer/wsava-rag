@@ -1,4 +1,4 @@
-# Consulta com RAG ao guia de vacinação de cães e gatos da WSAVA
+# 💉🐾 Consulta com RAG ao guia de vacinação de cães e gatos da WSAVA
 
 Perguntas em linguagem comum sobre vacinação de cães e gatos, respondidas apenas com base nas diretrizes da WSAVA 2024, com a página citada. Se a informação não está nos trechos encontrados, a resposta é "não encontrei".
 
@@ -17,7 +17,7 @@ python search.py qual idade para vacinar contra a gripe em cães
 >
 > (p. 13)
 
-## Como funciona
+## ⚙️ Como funciona
 
 **Indexação (uma vez):**
 
@@ -38,7 +38,7 @@ Os pedidos à Voyage e ao Gemini têm *timeout* de 60 segundos e até 3 tentativ
 
 O guia é internacional e não usa vários nomes comuns aqui, como "gripe" ou "V10". A reescrita da pergunta traduz esses nomes para os termos do guia (influenza canina, cinomose, parvovírus etc.), senão a busca não encontra o trecho.
 
-## Tecnologias
+## 🛠️ Tecnologias
 
 - Python
 - PostgreSQL com pgvector, hospedado no Supabase
@@ -47,7 +47,7 @@ O guia é internacional e não usa vários nomes comuns aqui, como "gripe" ou "V
 - Gemini (`gemini-3.5-flash-lite`) para reescrever a pergunta e gerar a resposta
 - `pypdf` para extrair o texto, `pdfplumber` para as tabelas, `psycopg` para acessar o banco e `requests` para as APIs
 
-## Como rodar
+## 🚀 Como rodar
 
 Requisitos: Python 3, um banco no Supabase e chaves da Voyage e do Gemini.
 
@@ -100,7 +100,7 @@ Depois acesse http://127.0.0.1:8000. Para perguntar direto pelo terminal:
 python search.py qual idade para vacinar contra a gripe em cães
 ```
 
-## O que aprendi
+## 📚 O que aprendi
 
 - Integrar APIs (Voyage e Gemini) e montar um *pipeline* de RAG do PDF até a resposta.
 - Fazer busca vetorial com pgvector e SQL parametrizado.
@@ -108,7 +108,7 @@ python search.py qual idade para vacinar contra a gripe em cães
 - Enviar dados em lotes para respeitar o *rate limit*.
 - Usar *retry* e *timeout* em chamadas a APIs, repetindo só os erros passageiros.
 
-### Investigando uma falha de busca
+### 🔍 Investigando uma falha de busca
 
 **Sintoma:** "qual idade para vacinar contra a gripe" respondia "não encontrei", embora o guia tenha essa informação.
 
@@ -124,7 +124,7 @@ python search.py qual idade para vacinar contra a gripe em cães
 
 Também conferi contra a fonte um resumo da tabela gerado por IA e encontrei um erro na idade de início de uma vacina.
 
-## Medição da busca
+## 📊 Medição da busca
 
 Em 12 perguntas com a página esperada anotada, a página certa veio entre os 5 primeiros trechos em todas (*recall@5* = 12/12). Para repetir:
 
@@ -137,6 +137,6 @@ python evaluate.py
 - A medição da busca usa poucas perguntas, as mesmas que orientaram os ajustes, e confere só a página, não o trecho nem a resposta.
 - Não substitui a avaliação de um médico-veterinário.
 
-## Fonte
+## 🔗 Fonte
 
 Diretrizes de vacinação de cães e gatos da [WSAVA](https://wsava.org) (World Small Animal Veterinary Association), 2024. O conteúdo pertence aos autores; o PDF não está neste repositório.
