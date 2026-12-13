@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Consulta de vacinação - WSAVA 2024</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="chat">
+    <header>
+      <h1>Consulta de vacinação com base nas diretrizes WSAVA 2024</h1>
+      <p>Projeto de estudo, sem vínculo com a WSAVA. Respostas geradas por IA podem conter erros: confira sempre a página citada no guia. Não substitui o médico-veterinário.</p>
+    </header>
+
+    <main id="messages">
+      <div class="message assistant">Olá. Pergunte sobre vacinação de cães e gatos. Eu respondo com base no guia e mostro a página.</div>
+      <div id="suggestions">
+        <button type="button" data-question="qual idade para vacinar contra a gripe em cães?">Vacina da gripe em cães</button>
+        <button type="button" data-question="gato FeLV positivo pode ser vacinado?">Gato FeLV positivo</button>
+        <button type="button" data-question="a vacina da giardia é recomendada?">Vacina da giardia</button>
+      </div>
+    </main>
+
+    <form id="form">
+      <input id="input" placeholder="Digite sua pergunta" autocomplete="off" required>
+      <button id="button">Enviar</button>
+    </form>
+  </div>
+
+  <script src="chat.js"></script>
+</body>
+</html>
